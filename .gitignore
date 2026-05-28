@@ -1,0 +1,4 @@
+githubflask/
+__pycache__/
+*.pyc
+.env
